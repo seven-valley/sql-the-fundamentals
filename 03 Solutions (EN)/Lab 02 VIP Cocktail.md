@@ -31,9 +31,6 @@ Each person has:
 :two: Create a table: **personne** (person)  
 :three: Add the prefix <code>inv_</code> to your table  
    
-## The relational model
-<img src="../img/db-svg/03-personne.png" width="200">
-
 
 ## The solution  :heart_eyes: :
 ```sql
