@@ -208,7 +208,7 @@ GROUP BY c.libelle;
 **11** - Calculate the average amount of the rental forms
 |montant moyen d'une fiche de location|
 |---|
-|131.8750|
+|151.8750|
 
 ```sql
 USE location_ski;
