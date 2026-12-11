@@ -42,3 +42,30 @@ JOIN film_actor fa ON a.actor_id = fa.actor_id
 JOIN film f ON f.film_id = fa.film_id
 WHERE f.title = 'ACADEMY DINOSAUR';
 ```
+
+
+05- Customers who never rented anything
+```sql
+SELECT c.customer_id, c.first_name
+FROM customer c
+LEFT JOIN rental r ON c.customer_id = r.customer_id
+WHERE r.rental_id IS NULL;
+```
+06- Films longer than the average length (subquery)
+```sql
+SELECT title, length FROM film
+WHERE length > (SELECT AVG(length) FROM film);
+```
+07- Rank films by length within each rating (window function)
+```sql
+SELECT title, rating, length,
+       RANK() OVER (PARTITION BY rating ORDER BY length DESC) AS rnk
+FROM film;
+```
+08- Monthly revenue
+```sql
+SELECT DATE_FORMAT(payment_date, '%Y-%m') AS month, SUM(amount) AS revenue
+FROM payment
+GROUP BY month
+ORDER BY month;
+```
