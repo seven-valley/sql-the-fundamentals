@@ -10,6 +10,7 @@ Install the sakila database
 04- Actors in a given film : ACADEMY DINOSAUR  
    
   ---
+  
 05 - Customers who never rented anything  
 06 - Films longer than the average length (subquery)  
 07 - Rank films by length within each rating (window function)  
