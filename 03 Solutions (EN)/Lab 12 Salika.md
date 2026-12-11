@@ -1,5 +1,4 @@
-# Lab 11 - Ski Rental, part 2: solution
-
+# Lab 12 -Salika
 Sakila: the 5 most rented films, then the 5 best customers
 
 ```sql
@@ -15,6 +14,7 @@ GROUP BY f.film_id, f.title
 ORDER BY nombre_locations DESC
 LIMIT 5;
 ```
+- Display the 5 best customers
 ```sql
 SELECT
     c.customer_id,
@@ -27,4 +27,19 @@ ORDER BY nb_locations DESC
 LIMIT 5;
 ```
 
-
+- Customers with their city and country
+```sql
+SELECT cu.first_name, cu.last_name, ci.city, co.country
+FROM customer cu
+JOIN address a ON cu.address_id = a.address_id
+JOIN city ci ON a.city_id = ci.city_id
+JOIN country co ON ci.country_id = co.country_id;
+```
+- Actors in a given film
+```sql
+SELECT a.first_name, a.last_name
+FROM actor a
+JOIN film_actor fa ON a.actor_id = fa.actor_id
+JOIN film f ON f.film_id = fa.film_id
+WHERE f.title = 'ACADEMY DINOSAUR';
+```
