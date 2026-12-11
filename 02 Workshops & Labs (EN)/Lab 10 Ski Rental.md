@@ -323,4 +323,4 @@ Do these queries first: :one:, :three:, :four:, :six:, :seven:  & :nine:
 **11** Calculate the average amount of the rental forms
 |montant moyen d'une fiche de location|
 |---|
-|131.8750|
+|151.25|
